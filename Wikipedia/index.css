@@ -1,0 +1,98 @@
+.row{
+    width: 330px;
+}
+span{
+    color: blue;
+}
+.col-3{
+    width: 330px;
+    gap: -20px;
+    margin: 20px;
+}
+p{
+    padding-left: 20%;
+    /* margin-top: -15%; */
+}
+.row2{
+    padding-left: 120%;
+    width: 100%;
+    margin-top: -125%;
+    display: flexbox;
+}.row3{
+    padding-left: 220%;
+    width: 100%;
+    margin-top: -165%;
+    display: flexbox;
+}
+.row4{
+    padding-left: 315%;
+    width: 100%;
+    margin-top: -136%;
+    display: flexbox;
+}
+.hero-pic{
+    /* width: 80%;
+    height: 30%; */
+    margin-left: 355px;
+    /* padding: 100px; */
+}
+ .p1{
+    margin-top: -15%;
+    margin-left: 40px;
+    /* padding-left: 50PX; */
+}
+.p2{
+    margin-left: 5%;
+    margin-top: -4%;
+}
+
+ /* .p3{
+    margin-top: -15%;
+    margin-left: 40px;
+
+}
+.p4{
+    margin-left: 5%;
+    margin-top: -4%;
+} */
+#q{
+    margin-top: 50px;
+}
+#w{
+    margin-top: 48px;
+}
+#e{
+    margin-top: 60px;
+}
+hr1{
+    /* margin-top: 100px; */
+}
+ul{
+    display: flex;
+    gap: 40px;
+    padding: 20px;
+    padding-left: 57%;
+    margin-top: -53px;
+}
+hr{
+    margin-top: 150px;
+}
+a{
+    text-decoration: none;
+}
+span{
+    /* gap: 10px; */
+    
+}
+.hr2{
+    margin-top: 10px;
+}
+#c1{
+    background-color: #f8f9fa;
+    color: (248,249,250)
+}
+/* #c{
+    background-color: #003862;
+    color: rgb(0,56,98);
+
+} */
